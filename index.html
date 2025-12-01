@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Drawer</title>
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Dashboard -->
+    <div class="dashboard">
+      <button>Open Drawer</button>
+    </div>
+    <!-- form / drawer -->
+    <form
+      class="drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+    >
+      <!-- Top drawer -->
+      <div class="top-drawer">
+        <!-- Blue container -->
+        <div class="blue-container">
+          <div class="form-title-and-close-icon">
+            <h1 id="drawer-title">New Project</h1>
+            <span class="close material-symbols-outlined">close</span>
+          </div>
+
+          <div class="form-description">
+            <p>
+              Get started by filling in the information below to create your new
+              project.
+            </p>
+          </div>
+        </div>
+
+        <!-- Input groups container -->
+        <div class="input-groups-container">
+          <div class="input-group">
+            <label for="project-name">Project name</label>
+            <input type="text" name="project-name" id="project-name" />
+          </div>
+
+          <div class="input-group">
+            <label for="project-description">Description</label>
+            <textarea
+              name="project-description"
+              id="project-description"
+              rows="5"
+            ></textarea>
+          </div>
+        </div>
+
+        <!-- teams and privacy -->
+        <div class="teams-and-privacy">
+          <div class="teams-container">
+            <div class="teams-title">
+              <p>Team Members</p>
+            </div>
+
+            <div class="avatars-container">
+              <div class="avatar">
+                <img src="./image/image.jpg" alt="avatar" />
+              </div>
+              <div class="avatar">
+                <img src="./image/image.jpg" alt="avatar" />
+              </div>
+              <div class="avatar">
+                <img src="./image/image.jpg" alt="avatar" />
+              </div>
+              <div class="avatar">
+                <img src="./image/image.jpg" alt="avatar" />
+              </div>
+              <div class="add-icon">
+                <span class="add material-symbols-outlined"> add </span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Privacy -->
+          <div class="privacy-container">
+            <div class="privacy-title">
+              <p>Privacy</p>
+            </div>
+            <div class="radio-input-container">
+              <div class="radio-input-group">
+                <div class="radio-input">
+                  <input
+                    type="radio"
+                    name="privacy"
+                    id="public"
+                    value="public_access"
+                  />
+                  <label for="public">Public access</label>
+                </div>
+                <p>Everyone with the link will see this project</p>
+              </div>
+
+              <div class="radio-input-group">
+                <div class="radio-input">
+                  <input
+                    type="radio"
+                    name="privacy"
+                    id="project_members"
+                    value="project_members"
+                  />
+                  <label for="project_members"
+                    >Private to project members</label
+                  >
+                </div>
+                <p>Only members of this project will be able to access</p>
+              </div>
+
+              <div class="radio-input-group">
+                <div class="radio-input">
+                  <input type="radio" name="privacy" id="you" value="you" />
+                  <label for="you">Private to you</label>
+                </div>
+                <p>You are the only one able to access this project</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="copy-and-learn-more">
+            <div class="copy-text-and-link">
+              <span class="link material-symbols-outlined">link</span>
+              <a href="#">Copy link</a>
+            </div>
+            <div class="learn-more">
+              <span class="help material-symbols-outlined">help</span>
+              <p>Learn more about sharing</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- Bottom drawer container -->
+      <div class="bottom-drawer-container">
+        <button class="non-active">Cancel</button>
+        <button class="active">Save</button>
+      </div>
+    </form>
+  </body>
+</html>
